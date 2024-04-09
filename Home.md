@@ -2,7 +2,7 @@
 
 ## **Branches**
 
-Craft_Menu
+[Craft Menu](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu)
 
 ## **Hacks**
 
