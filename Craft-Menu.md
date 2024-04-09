@@ -15,7 +15,7 @@ For in-world use, just add a sign object and reference the handy EventScript bel
 
 `Craft_EventScript_CraftTable`
 
-**Please submit a PR** if you notice anything or have any upgrades. I've done a bunch of bug testing myself but it's always good to have a fresh pair of eyes, and there ain't nothing in this world of ours that can't stand some improvement. [How Does It Work?](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu/_edit#how-does-it-work)
+**Please submit a PR** if you notice anything or have any upgrades. I've done a bunch of bug testing myself but it's always good to have a fresh pair of eyes, and there ain't nothing in this world of ours that can't stand some improvement. [How Does It Work?](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu/#how-does-it-work)
 
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/b5eebac7-24fe-4094-ac66-908d37cf9023" width="250"/>
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/7546e402-a17b-4a0a-a873-77234ed1e808" width="250"/>
