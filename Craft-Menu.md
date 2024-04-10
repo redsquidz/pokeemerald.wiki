@@ -15,6 +15,8 @@ For in-world use, just add a sign object and reference the handy EventScript bel
 
 `Craft_EventScript_CraftTable`
 
+**NOTE:** If you'd like to remove the Crafting Tutorial, make sure to discard all of the incoming changes for the Route102 scripts, the InsideOfTruck scripts, and keep the Route102 map the same as it changes a couple tiles and adds a sign event.
+
 **Please submit a PR** if you notice anything or have any upgrades. I've done a bunch of bug testing myself but it's always good to have a fresh pair of eyes, and there ain't nothing in this world of ours that can't stand some improvement. [How Does It Work?](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu/#how-does-it-work)
 
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/b5eebac7-24fe-4094-ac66-908d37cf9023" width="250"/>
